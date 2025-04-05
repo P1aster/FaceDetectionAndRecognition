@@ -1,0 +1,8 @@
+pytorch
+torchvision
+PyYAML
+itertools
+skimage
+opencv-python
+numpy
+torch
