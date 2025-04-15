@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/FaceDetectionAndRecognition.iml" filepath="$PROJECT_DIR$/.idea/FaceDetectionAndRecognition.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/FaceDetectionAndRecognision.iml" filepath="$PROJECT_DIR$/.idea/FaceDetectionAndRecognision.iml" />
     </modules>
   </component>
 </project>
